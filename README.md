@@ -12,7 +12,7 @@
 <sup>2</sup>Southern University of Science and Technology
 <br>
 
-<a href='[https://openreview.net/pdf?id=DdP4SoPK7L](https://arxiv.org/abs/2612.24442)'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
+<a href='https://arxiv.org/abs/2612.24442'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
 <a href='https://github.com/Liuwq-bit/VGDPO'><img src='https://img.shields.io/badge/Code-Github-blue?logo=github'></a>
 <a href='https://huggingface.co/Tanh01/VGDPO-LLaVA-1.5-7B'><img src='https://img.shields.io/badge/VGDPO-LLaVA_1.5_7B-yellow'></a>
 <a href='https://huggingface.co/Tanh01/VGDPO-LLaVA-1.5-13B'><img src='https://img.shields.io/badge/VGDPO-LLaVA_1.5_13B-yellow'></a>
